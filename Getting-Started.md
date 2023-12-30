@@ -10,5 +10,5 @@ cd ex_nvr
 sudo ./run
 ```
 
-You'll find the default username & password in the Reademe.md 
+You'll find the default username & password in the Readme.md 
 Then get going with a local camera (Try onvif discovery) or a public rtsp stream or a local .mp4 file
