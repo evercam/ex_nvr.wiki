@@ -1,1 +1,1 @@
-only up to 1080p
+only up to 1080p on the Raspberry Pi models 4 and 5
