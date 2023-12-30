@@ -1,1 +1,2 @@
-not live stream
+Where a camera provides a h265 stream, it will be recorded as h265 and, when viewing recordings, they will be transcoded to h264.
+When a live view is requested from this camera, it will play the secondary stream.
