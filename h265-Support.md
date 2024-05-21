@@ -1,5 +1,11 @@
-Where a camera provides a h265 stream, it will be recorded as h265 and, when viewing recordings, they will be transcoded to h264.
+Many IP cameras provides `H265` encoded streams, `ExNVR` record the stream as it is, no transcoding is done at all. The same thing for the generated `HLS` playlists.
 
-When a live view is requested from this camera, it will play the secondary stream.
+You can check [here](https://caniuse.com/hevc) for `hevc` support for your browser.
 
-*Update* where a browser supports h265, then h265 live view is used. Our current understanding is that browsers running on AMD hardware will not support h265 in the browser.
+To reach a wider audience, it's preferable to set the secondary (sub) stream of the camera to encode to `H264`, if a user cannot play the main stream which is in `hevc` on the browser, at least he can play the secondary (sub) stream.
+
+### Known Issues
+
+* Chrome may not play `h265` stream even when the machine supports hardware decoding (this is the case when you use AMD with VA-API)
+
+  An alternative (at least for testing purposes) is to use [this](https://github.com/StaZhu/enable-chromium-hevc-hardware-decoding).
