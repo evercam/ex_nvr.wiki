@@ -2,7 +2,7 @@
 * [[Getting Started]]
 
 ###  Hard Things
-* [[h265 Support]]
+* [[H265 Support]]
 * [[Hardware Decoding]]
 
 
